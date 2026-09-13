@@ -1,0 +1,145 @@
+html {
+  font-family: Ubuntu, sans-serif;
+  font-weight: 300;
+}
+
+body * {
+  box-sizing: border-box;
+}
+
+.article {
+  padding-top: 80px;
+  padding-bottom: 120px;
+}
+
+.container {
+  max-width: 1250px;
+  margin: 0 auto;
+  padding: 0 15px;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p {
+  margin: 0;
+}
+
+.article-title {
+  margin-bottom: 40px;
+  font-family: Oswald, sans-serif;
+  font-weight: 600;
+  text-transform: uppercase;
+  line-height: 115%;
+  color: #2c332f;
+}
+
+.article-title-large {
+  max-width: 596px;
+  font-size: 48px;
+}
+
+.article-title-medium {
+  font-size: 36px;
+}
+
+.article-text {
+  margin-bottom: 20px;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 130%;
+  color: #535755;
+}
+
+.article-text-mb {
+  margin-bottom: 80px;
+}
+
+.article-decor-wrapper {
+  position: relative;
+}
+
+.article-decor-wrapper::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  background: url(../images/decor.svg) no-repeat;
+  width: 528px;
+  height: 48px;
+}
+
+.article-decor-wrapper-1::before {
+  top: 100px;
+  left: -350px;
+}
+
+.article-decor-wrapper-2::before {
+  top: 328px;
+  right: -350px;
+}
+
+.article-img {
+  width: 100%;
+  height: auto;
+}
+
+.article-maxw {
+  max-width: 744px;
+}
+
+.text-mb {
+  margin-bottom: 20px;
+}
+/*  */
+.article-list {
+  padding-left: 16px;
+  margin-top: 0;
+  list-style: none;
+  position: relative;
+}
+
+.list-li-wrapper {
+  position: relative;
+  margin: 0;
+  padding: 0;
+}
+
+.article-item::before {
+  position: absolute;
+  left: -17px;
+  top: 50%;
+  transform: translateY(-50%);
+  content: "";
+  width: 8px;
+  height: 8px;
+  background-color: #3596ed;
+  border-radius: 50%;
+}
+
+.article-item {
+  margin-bottom: 12px;
+}
+
+.article-play-button {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  width: 60px;
+  height: 60px;
+  background-color: #3596ed;
+  border: none;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+.article-text-mb-2 {
+  margin-bottom: 40px;
+}
