@@ -1,0 +1,124 @@
+<!doctype html>
+<html class="page" lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./css/index.css" />
+    <title>SHOP.CO</title>
+  </head>
+  <body class="page__body">
+    <header class="header">
+      <div class="header__promo">
+        <div class="header__promo-container container">
+          <div class="header__text-promo-wrapper">
+            <p class="header__promo-text">
+              Зарегистрируйтесь и получите скидку 20% на первую покупку.
+            </p>
+            <a class="header__promo-link" href="#">Зарегистрироваться сейчас</a>
+          </div>
+          <button class="header__promo-btn">
+            <svg width="24" height="24">
+              <use
+                class="header__promo-icon"
+                href="./icons/main-sprite.svg#menu-cross"
+              ></use>
+            </svg>
+          </button>
+        </div>
+      </div>
+      <div class="header__main">
+        <div class="header__main-container container">
+          <div class="header__left">
+            <button
+              class="burger burger--open"
+              role="menubar"
+              aria-label="Открыть меню"
+              aria-expanded="false"
+              aria-controls="header__menu"
+            >
+              <svg width="24" height="24">
+                <use
+                  class="burger__icon"
+                  href="./icons/main-sprite.svg#burger-icon"
+                ></use>
+                <use
+                  class="burger__cross-icon"
+                  href="./icons/main-sprite.svg#menu-cross"
+                ></use>
+              </svg>
+            </button>
+            <a class="header__logo" href="#">SHOP.CO</a>
+          </div>
+          <nav class="header__menu header__menu--open">
+            <ul class="header__list">
+              <li class="header__list-element">
+                <a href="" class="header__list-link">
+                  Магазин
+                  <svg width="16" height="16">
+                    <use
+                      class="header__shop-icon"
+                      href="./icons/main-sprite.svg#arrow-bottom"
+                    ></use>
+                  </svg>
+                </a>
+              </li>
+              <li class="header__list-element">
+                <a href="" class="header__list-link">Скидки</a>
+              </li>
+              <li class="header__list-element">
+                <a href="" class="header__list-link">Новые поступления</a>
+              </li>
+              <li class="header__list-element">
+                <a href="" class="header__list-link">Бренды</a>
+              </li>
+            </ul>
+          </nav>
+          <form class="header__form" role="search">
+            <button class="header__form-btn aria-label=" Поиск по сайту>
+              <svg width="24" height="24">
+                <use
+                  class="header__form-icon"
+                  href="./icons/main-sprite.svg#search-icon"
+                ></use>
+              </svg>
+            </button>
+            <input
+              class="header__input"
+              type="text"
+              type="search"
+              placeholder="Искать товары..."
+              aria-label="Искать товары"
+            />
+          </form>
+          <div class="header__actions">
+            <button class="header__search-btn">
+              <svg width="24" height="24">
+                <use
+                  class="header__search-icon"
+                  href="./icons/main-sprite.svg#search-icon"
+                ></use>
+              </svg>
+            </button>
+
+            <button class="header__basket-btn">
+              <svg width="24" height="24">
+                <use
+                  class="header__basket-icon"
+                  href="./icons/main-sprite.svg#basket"
+                ></use>
+              </svg>
+            </button>
+            <button class="header__profile-btn">
+              <svg width="24" height="24">
+                <use
+                  class="header__profile-icon"
+                  href="./icons/main-sprite.svg#profile"
+                ></use>
+              </svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </header>
+  </body>
+</html>

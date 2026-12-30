@@ -1,0 +1,21 @@
+:root {
+  /* container */
+  --container-width: 1240px;
+  --container-padding: 15px;
+
+  /* color */
+  --main-color: #000;
+  --second-color: #00000066;
+  --accent-color: #636363;
+  --active-color: #969696;
+
+  /* fonts weight */
+  --font-family: Manrope;
+
+  /* transitions */
+  --transition-time: 0.2s;
+
+  /* layers */
+  --layer-1: 1;
+  --layer-2: 2;
+}

@@ -1,0 +1,29 @@
+@media (width > 992px) {
+  .burger {
+    display: none;
+  }
+}
+
+.burger {
+  width: 24px;
+  height: 24px;
+  z-index: 1;
+}
+
+.burger__icon {
+  fill: #000;
+}
+
+.burger__cross-icon {
+  stroke: #fff;
+}
+
+.burger__icon,
+.burger--open .burger__cross-icon {
+  display: block;
+}
+
+.burger__cross-icon,
+.burger--open .burger__icon {
+  display: none;
+}

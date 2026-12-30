@@ -1,0 +1,49 @@
+@font-face {
+  font-family: Manrope;
+  src:
+    local("Manrope-Regular"), local("ManropeRegular"),
+    url(../../fonts/Manrope-Regular.woff2);
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: Manrope;
+  src:
+    local("Manrope-Medium"), local("Manrope Medium"),
+    url(../../fonts/Manrope-Medium.woff2);
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: Manrope;
+  src:
+    local("Manrope-Bold"), local("Manrope Bold"),
+    url(../../fonts/Manrope-Bold.woff2);
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: Unbounded;
+  src:
+    local("Unbounded-Bold") local("Unbounded Bold"),
+    url(../../fonts/Unbounded-Bold.woff2);
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: Unbounded;
+  src:
+    local("Unbounded-Black"), local("Unbounded Black"),
+    url(../../fonts/Unbounded-Black.woff2);
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}
